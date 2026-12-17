@@ -1,0 +1,146 @@
+[
+    {
+        "domain": "www.postman.com",
+        "company_overview": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.",
+        "target_audience": [
+            "Developers",
+            "API teams",
+            "Software companies",
+            "Enterprise teams"
+        ],
+        "contact_emails": [
+            {
+                "email": "info@postman.com",
+                "source_url": "https://www.postman.com/company/contact-us/"
+            },
+            {
+                "email": "help@postman.com",
+                "source_url": "https://www.postman.com/company/contact-sales/"
+            },
+            {
+                "email": "info-jp@postman.com",
+                "source_url": "https://www.postman.com/company/contact-us/"
+            }
+        ],
+        "leadership": [
+            {
+                "name": "Abhinav Asthana",
+                "title": "CEO/Co-Founder",
+                "linkedin_url": null,
+                "source_url": "https://www.postman.com/company/about-postman/"
+            },
+            {
+                "name": "Ankit Sobti",
+                "title": "CTO/Co-Founder",
+                "linkedin_url": null,
+                "source_url": "https://www.postman.com/company/about-postman/"
+            }
+        ],
+        "confidence_score": 0.9,
+        "sources": [
+            "https://www.postman.com/",
+            "https://www.postman.com/company/about-postman/",
+            "https://www.postman.com/company/careers/",
+            "https://www.postman.com/company/contact-sales/",
+            "https://www.postman.com/company/contact-us/",
+            "https://www.postman.com/company/press-media/"
+        ],
+        "status": "success",
+        "errors": []
+    },
+    {
+        "domain": "supabase.com",
+        "company_overview": "Supabase is a Postgres development platform that provides a suite of tools including authentication, real‑time data, storage, and edge functions. It offers a fully managed Postgres database with built‑in authentication, real‑time APIs, and vector embeddings, enabling developers to build and scale applications quickly.",
+        "target_audience": [
+            "Developers",
+            "Startups",
+            "AI builders",
+            "Enterprises",
+            "SaaS companies"
+        ],
+        "contact_emails": [
+            {
+                "email": "legal@supabase.com",
+                "source_url": "https://supabase.com/contact-us"
+            },
+            {
+                "email": "privacy@supabase.com",
+                "source_url": "https://supabase.com/contact-us"
+            },
+            {
+                "email": "abuse@supabase.com",
+                "source_url": "https://supabase.com/contact-us"
+            },
+            {
+                "email": "security@supabase.com",
+                "source_url": "https://supabase.com/contact-us"
+            },
+            {
+                "email": "help-events@supabase.com",
+                "source_url": "https://supabase.com/contact-us"
+            }
+        ],
+        "leadership": [
+            {
+                "name": "Aron Korenblit",
+                "title": "Founder",
+                "linkedin_url": null,
+                "source_url": "https://supabase.com/company"
+            },
+            {
+                "name": "Brian Douglas",
+                "title": "Founder",
+                "linkedin_url": null,
+                "source_url": "https://supabase.com/company"
+            },
+            {
+                "name": "Seth",
+                "title": "Chief Innovation Officer",
+                "linkedin_url": null,
+                "source_url": "https://supabase.com/solutions/innovation-teams"
+            },
+            {
+                "name": "Tracy Lane",
+                "title": "General Counsel",
+                "linkedin_url": null,
+                "source_url": "https://supabase.com/contact-us"
+            }
+        ],
+        "confidence_score": 0.8,
+        "sources": [
+            "https://supabase.com/",
+            "https://supabase.com/company",
+            "https://supabase.com/contact-us",
+            "https://supabase.com/solutions/innovation-teams"
+        ],
+        "status": "success",
+        "errors": []
+    },
+    {
+        "domain": "vapi.ai",
+        "company_overview": "Vapi builds advanced voice AI agents for businesses, enabling rapid deployment and continuous improvement of voice interactions. Their platform offers enterprise-grade scalability, compliance, and real-time monitoring to support high-volume, mission-critical applications.",
+        "target_audience": [
+            "Enterprise teams",
+            "Early-stage builders",
+            "Scaling production teams",
+            "Large organizations requiring high reliability"
+        ],
+        "contact_emails": [],
+        "leadership": [
+            {
+                "name": "Jason Mitura",
+                "title": "VP of Software Development",
+                "linkedin_url": null,
+                "source_url": "https://vapi.ai/"
+            }
+        ],
+        "confidence_score": 0.9,
+        "sources": [
+            "https://vapi.ai/",
+            "https://vapi.ai/pricing",
+            "https://vapi.ai/sales"
+        ],
+        "status": "success",
+        "errors": []
+    }
+]
